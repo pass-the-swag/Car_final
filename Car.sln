@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Car", "Car\Car.csproj", "{114E0FB6-A43C-4924-B3AA-0E99015FCE8B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{FF493787-52B9-420A-86C2-B18E88062542} = {FF493787-52B9-420A-86C2-B18E88062542}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Library", "Library\Library.csproj", "{FF493787-52B9-420A-86C2-B18E88062542}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{114E0FB6-A43C-4924-B3AA-0E99015FCE8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{114E0FB6-A43C-4924-B3AA-0E99015FCE8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{114E0FB6-A43C-4924-B3AA-0E99015FCE8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{114E0FB6-A43C-4924-B3AA-0E99015FCE8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FF493787-52B9-420A-86C2-B18E88062542}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF493787-52B9-420A-86C2-B18E88062542}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF493787-52B9-420A-86C2-B18E88062542}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF493787-52B9-420A-86C2-B18E88062542}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CF9BC631-58C7-4D77-A1B4-36A7AC152D19}
+	EndGlobalSection
+EndGlobal
